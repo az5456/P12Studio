@@ -1,0 +1,30 @@
+name: Publish P12 Studio 0.12
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-012.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'az5456/P12Studio' && github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: az5456/P12Studio
+    steps:
+      - name: Verify package and publish private release
+        run: |
+          set -euo pipefail
+          sha=b764cc39e34bb9c2c2cb34dbc6a0eff3ffd290ae
+          file=P12Studio-0.12-Windows.zip
+          test "$(gh api repos/$GH_REPO --jq .private)" = true
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/downloads/$file?ref=$sha" > "$file"
+          echo "7c1c96898059a6d3a1fc4160f5deb9ccccfff1c4f98c9356c33fc5c8ab731d2a  $file" | sha256sum -c
+          gh release create v0.12 "$file" --target "$sha" --latest --title 'P12 Studio 0.12' --notes 'Initial Windows release. Download P12Studio-0.12-Windows.zip below, extract all files and open P12Studio.exe. No installation required. Includes the matching source, GPLv3 license and user guide.
+
+          Create multilingual labels with per-line fonts, add images, export PNG files and print over Bluetooth LE on a Phomemo P12.'
+          gh release download v0.12 -p "$file" -D verify
+          cmp "$file" "verify/$file"
+          test "$(gh api repos/$GH_REPO/releases/latest --jq .tag_name)" = v0.12
