@@ -21,7 +21,7 @@ jobs:
           sha=b764cc39e34bb9c2c2cb34dbc6a0eff3ffd290ae
           file=P12Studio-0.12-Windows.zip
           test "$(gh api repos/$GH_REPO --jq .private)" = true
-          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/downloads/$file?ref=$sha" > "$file"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" "$GITHUB_API_URL/repos/$GH_REPO/contents/downloads/$file?ref=$sha" -o "$file"
           echo "7c1c96898059a6d3a1fc4160f5deb9ccccfff1c4f98c9356c33fc5c8ab731d2a  $file" | sha256sum -c
           if ! gh release view v0.12 >/dev/null 2>&1; then
           gh release create v0.12 "$file" --target "$sha" --latest --title 'P12 Studio 0.12' --notes 'Initial Windows release. Download P12Studio-0.12-Windows.zip below, extract all files and open P12Studio.exe. No installation required. Includes the matching source, GPLv3 license and user guide.
