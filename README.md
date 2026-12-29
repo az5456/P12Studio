@@ -29,4 +29,10 @@ This independent, experimental application has no affiliation with or endorsemen
 | Build.cmd | Local compilation and resource embedding |
 | P12Studio.ico, P12Studio.png, Wordmark.png | Application icon and header artwork |
 
-See the [user guide](GUIDE.md) for settings, troubleshooting and verification. See [notices](NOTICES.md) for credits and rights. No open-source license has been granted for P12 Studio as a whole.
+See the [user guide](GUIDE.md) for settings, troubleshooting and verification. See [notices](NOTICES.md) for credits and rights.
+
+## License
+
+P12 Studio is free software under the [GNU General Public License, version 3 only](LICENSE) (SPDX identifier **GPL-3.0-only**). You may use, study, modify and redistribute it under those terms. It comes without warranty to the extent allowed by law.
+
+When sharing a build, include the license and notices. A straightforward way to provide the corresponding source is to package the matching C# files, build script and artwork with the executable. Mark modified versions with a prominent description and date of your changes. See [NOTICES.md](NOTICES.md) for the scope of the license and third-party credits.
