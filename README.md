@@ -6,22 +6,17 @@ P12 Studio 0.12 is a portable Windows label editor for the Phomemo P12. Design a
 
 This independent, experimental application has no affiliation with or endorsement from the printer manufacturer. Other printer models have not been verified.
 
-## [Download P12 Studio 0.12 for Windows](https://github.com/az5456/P12Studio/raw/main/downloads/P12Studio-0.12-Windows.zip)
+## Download
+
+[![Download P12 Studio for Windows](download.svg)](https://github.com/az5456/P12Studio/releases/latest)
 
 **No installation or compilation required.** Built on Windows 10 x64 with .NET Framework 4.8.
 
-1. Download the ZIP above, right-click it and select **Extract All**.
+1. Under **Assets**, download the ZIP ending in **-Windows.zip**. Right-click the downloaded file and select **Extract All**.
 2. Open the extracted folder and double-click **P12Studio.exe**. The app is unsigned. Use a folder where you can save files.
 3. Type a label and select **Save PNG**, or [pair your printer and print](GUIDE.md#connect-a-printer).
 
-The ZIP includes the matching source in the **source** folder. You can also [browse the exact source revision](https://github.com/az5456/P12Studio/tree/4ac1aec2dd03ed3e2288b72f8573dfb1ec0a3746).
-
-<details>
-<summary>Verify the ZIP (SHA-256)</summary>
-
-    7c1c96898059a6d3a1fc4160f5deb9ccccfff1c4f98c9356c33fc5c8ab731d2a
-
-</details>
+The ZIP includes the matching source in the **source** folder. See [all releases](https://github.com/az5456/P12Studio/releases) for earlier versions.
 
 ## Build from source (optional)
 
