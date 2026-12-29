@@ -1,0 +1,19 @@
+# Local settings and builds
+settings.xml
+*.exe
+*.pdb
+*.zip
+bin/
+obj/
+.vs/
+*.user
+Thumbs.db
+Desktop.ini
+
+# Local photos and artwork drafts
+*.jpg
+*.jpeg
+*.webp
+*.png
+!P12Studio.png
+!Wordmark.png
