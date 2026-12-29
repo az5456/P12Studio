@@ -17,8 +17,10 @@ Start with two lines such as “Audio” and “Input 1”. Click in the first l
 - **Alignment** positions shorter lines relative to the widest line. **Line spacing** adds space between rows. If the block exceeds the available height, text and line spacing shrink together.
 - **Open image** accepts PNG, JPEG, BMP, GIF and TIFF. Select the side, image height and gap. The gap applies only when both text and an image are present.
 - **Light / Dark** changes the image threshold. Double-click the slider to restore 145. Try **Dither photo** for photographs. For line art, start with dithering off.
-- **Offset** moves the printed content up or down by up to 8 dots. Negative values move it up. At 8 dots per millimeter, a change of 4 dots moves it by 0.5 mm. Preview and PNG remain centered. The available height ranges from 80 to 88 dots within the 96-dot raster.
-- **Save PNG** exports the rendered pixels. The estimated length excludes extra tape feed. The editor supports up to 500 characters and an 8,000-dot raster length.
+- **Offset** moves the printed content up or down by up to 8 dots. Negative values move it up. At 8 dots per millimeter, a change of 4 dots moves it by 0.5 mm. The preview stays centered. The available height ranges from 80 to 88 dots within the 96-dot raster.
+- **Label length** excludes extra tape feed. The editor supports up to 500 characters and an 8,000-dot raster length.
+
+If you need an image of the label, **Save PNG** saves a copy of the preview.
 
 ## Portable settings and privacy
 
@@ -41,4 +43,4 @@ The application reads paired device information locally and sends print data to 
 
 ## Check a new build
 
-Run from a fresh writable folder. Export a two-line PNG, then change language and export again. The pixels should match. Check both image positions and all three alignments. Close and reopen to verify preferences. For a hardware check, use one short label and inspect the margins before adjusting offset.
+Run from a fresh writable folder. Create a two-line label and switch languages. The preview should stay the same. Check both image positions and all three alignments. Close and reopen to verify preferences. For a hardware check, use one short label and inspect the margins before adjusting offset.
